@@ -1,0 +1,68 @@
+# =========================
+# Laravel
+# =========================
+
+/vendor
+/node_modules
+
+/public/storage
+/storage/*.key
+
+.env
+.env.*
+!.env.example
+
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+
+# =========================
+# Laravel cache & logs
+# =========================
+/storage/logs/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+
+!/storage/framework/.gitignore
+!/storage/framework/cache/.gitignore
+!/storage/framework/sessions/.gitignore
+!/storage/framework/views/.gitignore
+
+# =========================
+# IDE & OS files
+# =========================
+.idea/
+.vscode/
+*.swp
+*.swo
+*.bak
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Composer & npm
+# =========================
+composer.lock
+package-lock.json
+yarn.lock
+
+# =========================
+# PHPUnit
+# =========================
+.phpunit.cache
+
+# =========================
+# Build files
+# =========================
+/public/hot
+/public/mix-manifest.json
+
+# =========================
+# Git
+# =========================
+.git
